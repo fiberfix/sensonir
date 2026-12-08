@@ -1,0 +1,14 @@
+{
+  "version": "0.9.6",
+  "url": "https://sensonir.fiberfix.co.il/files/Sensonir-Setup-0.9.6.exe",
+  "sha256": "c9f25f7f60c4e9caaf7f62eb719c0f4508778051f5dd46bbb45efece769f4588",
+  "size": 32471326,
+  "notes": [
+    "New Settings screen",
+    "Start with Windows and the notification-area icon",
+    "Temperature alerts and a CSV sensor log",
+    "Updates from inside the app",
+    "°F and Mbps units"
+  ],
+  "published": "2026-12-08"
+}
