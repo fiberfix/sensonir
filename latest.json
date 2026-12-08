@@ -1,6 +1,6 @@
 {
   "version": "0.9.6",
-  "url": "https://sensonir.fiberfix.co.il/files/Sensonir-Setup-0.9.6.exe",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.6/Sensonir-Setup-0.9.6.exe",
   "sha256": "c9f25f7f60c4e9caaf7f62eb719c0f4508778051f5dd46bbb45efece769f4588",
   "size": 32471326,
   "notes": [
