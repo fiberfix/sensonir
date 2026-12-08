@@ -1,14 +1,10 @@
 {
-  "version": "0.9.6",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.6/Sensonir-Setup-0.9.6.exe",
-  "sha256": "c9f25f7f60c4e9caaf7f62eb719c0f4508778051f5dd46bbb45efece769f4588",
-  "size": 32471326,
+  "version": "0.9.6.1",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.6.1/Sensonir-Setup-0.9.6.1.exe",
+  "sha256": "02e0432852c0c9c19f7b91b45a59162e9b755b7f99d5af715f5f09403576159e",
+  "size": 32854990,
   "notes": [
-    "New Settings screen",
-    "Start with Windows and the notification-area icon",
-    "Temperature alerts and a CSV sensor log",
-    "Updates from inside the app",
-    "°F and Mbps units"
+    "Fix: 0.9.6 did not open on a regular start (a missing part in the build)"
   ],
   "published": "2026-12-08"
 }
