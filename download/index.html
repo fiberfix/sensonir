@@ -74,7 +74,7 @@
   <h1 data-i18n="d_h1">ההורדה מתחילה…</h1>
   <p class="g-sub" data-i18n="d_sub">Sensonir ל-Windows יורדת עכשיו למחשב שלכם.</p>
   <p class="g-meta"><span id="rowVer" hidden><span data-i18n="g_meta">גרסה</span> <bdi id="gVer" dir="ltr"></bdi></span><span id="rowSize" hidden> &nbsp;·&nbsp; <bdi id="gSize" dir="ltr"></bdi></span></p>
-  <p class="g-dl-retry"><span data-i18n="d_retry_a">ההורדה לא התחילה?</span> <a id="dlLink" href="https://sensonir.fiberfix.co.il/files/Sensonir-Setup-0.9.6.exe" data-i18n="d_retry_b">לחצו כאן להורדה</a></p>
+  <p class="g-dl-retry"><span data-i18n="d_retry_a">ההורדה לא התחילה?</span> <a id="dlLink" href="https://github.com/fiberfix/sensonir/releases/latest" data-i18n="d_retry_b">לחצו כאן להורדה</a></p>
 </section>
 
 <section class="g-wrap">
@@ -126,7 +126,7 @@ window.FAB_PAGE_T = {
     document.getElementById('gVer').textContent = f.version;
     document.getElementById('rowVer').hidden = false;
     if(f.size){ document.getElementById('gSize').textContent = Math.round(f.size / 1048576) + ' MB'; document.getElementById('rowSize').hidden = false; }
-    if(/^https:\/\/sensonir\.fiberfix\.co\.il\/files\/Sensonir-Setup-[0-9.]+\.exe$/.test(f.url || '')){
+    if(/^https:\/\/(github\.com\/fiberfix\/sensonir\/releases\/download\/|sensonir\.fiberfix\.co\.il\/files\/)/.test(f.url || '')){
       document.getElementById('dlLink').href = f.url;
       setTimeout(function(){ window.location.href = f.url; }, 900);
     }
