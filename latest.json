@@ -1,12 +1,11 @@
 {
-  "version": "0.9.14",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.14/Sensonir-Setup-0.9.14.exe",
-  "sha256": "2b42f267b9788cc64297d61533d1f7583888f8b45f5f731464945d20d30c2f34",
-  "size": 41303134,
+  "version": "0.9.15",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.15/Sensonir-Setup-0.9.15.exe",
+  "sha256": "77c4c526370d8610b8cad254ddefb3f64d7dbf6ada29527b5fa118068b050b7f",
+  "size": 41313987,
   "notes": [
-    "Lighting: RGB RAM, graphics cards, keyboards and motherboard headers through OpenRGB - tested on real hardware",
-    "Lighting tells you when OpenRGB is needed and installs it with one button",
-    "A keyboard OpenRGB drives is not driven twice through Windows Dynamic Lighting"
+    "Cooling: choosing a profile turns fan control on (before, it waited for the switch)",
+    "Lighting: a wireless keyboard that is asleep no longer hides the RAM and graphics card lighting"
   ],
   "published": "2026-12-09"
 }
