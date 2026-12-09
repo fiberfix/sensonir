@@ -1,12 +1,13 @@
 {
-  "version": "0.9.12",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.12/Sensonir-Setup-0.9.12.exe",
-  "sha256": "39a662275b6e7a64985135ccd9184376e297a3c9ad8e58f5919b856200a256ba",
-  "size": 33632923,
+  "version": "0.9.13",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.13/Sensonir-Setup-0.9.13.exe",
+  "sha256": "e84fab95a72b910c3d9b92c32ef82ec87a3b2eeb24c81ded9d21080613049e15",
+  "size": 41297566,
   "notes": [
-    "Cooling: finds other programs that hold the fans (such as SignalRGB) and says what to turn off",
-    "A fan that does not answer is no longer blamed on the motherboard",
-    "Panel: more screen sizes for 10-inch displays"
+    "New: Lighting - every RGB light on one canvas, like SignalRGB",
+    "Effects in layers, painted across the whole case; place, resize and turn every fan and strip",
+    "Each port of each controller on its own; bring in your SignalRGB layout in one click",
+    "Nollie / PrismRGB controllers built in; motherboard headers, RAM and graphics cards through OpenRGB"
   ],
   "published": "2026-12-09"
 }
