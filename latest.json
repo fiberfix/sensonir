@@ -1,13 +1,12 @@
 {
-  "version": "0.9.11",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.11/Sensonir-Setup-0.9.11.exe",
-  "sha256": "6c617e31d3a6ca752d59c0ea27f1406e9c1e00fef9f70057e4c7232668703c19",
-  "size": 33634373,
+  "version": "0.9.12",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.12/Sensonir-Setup-0.9.12.exe",
+  "sha256": "39a662275b6e7a64985135ccd9184376e297a3c9ad8e58f5919b856200a256ba",
+  "size": 33632923,
   "notes": [
-    "New: Cooling - Sensonir controls every fan, the water pump and the graphics card fans",
-    "Ready profiles: Quiet, Balanced, Performance, Full speed - and your own",
-    "A curve per fan by the processor, the graphics card or the hotter of the two",
-    "Calibration, a heat emergency at full speed, and the BIOS takes over when Sensonir closes"
+    "Cooling: finds other programs that hold the fans (such as SignalRGB) and says what to turn off",
+    "A fan that does not answer is no longer blamed on the motherboard",
+    "Panel: more screen sizes for 10-inch displays"
   ],
   "published": "2026-12-09"
 }
