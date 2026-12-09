@@ -1,10 +1,13 @@
 {
-  "version": "0.9.21",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.21/Sensonir-Setup-0.9.21.exe",
-  "sha256": "a59047c4b640ffd2abcd1ce7c5510ee00986def5f47e653151dfd319c8e25109",
-  "size": 41305967,
+  "version": "0.9.22",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.22/Sensonir-Setup-0.9.22.exe",
+  "sha256": "ee25fd3b7eaa95118bff8c5237bd5754e9563cb76ff0c57a001a7a9ca9417330",
+  "size": 41331059,
   "notes": [
-    "Sensonir looks for a new version every 10 minutes"
+    "Panel: numbers run to each new reading like a sports-car dash, with a short glow in the tile's color",
+    "Panel: bars sweep like a needle with a glowing tip; times and names roll over",
+    "Panel: nothing jumps any more - the boxes keep their size when values change",
+    "Settings: sliders go straight to where you click and stay steady while you drag"
   ],
   "published": "2026-12-09"
 }
