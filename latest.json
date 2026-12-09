@@ -1,13 +1,12 @@
 {
-  "version": "0.9.13",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.13/Sensonir-Setup-0.9.13.exe",
-  "sha256": "e84fab95a72b910c3d9b92c32ef82ec87a3b2eeb24c81ded9d21080613049e15",
-  "size": 41297566,
+  "version": "0.9.14",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.14/Sensonir-Setup-0.9.14.exe",
+  "sha256": "2b42f267b9788cc64297d61533d1f7583888f8b45f5f731464945d20d30c2f34",
+  "size": 41303134,
   "notes": [
-    "New: Lighting - every RGB light on one canvas, like SignalRGB",
-    "Effects in layers, painted across the whole case; place, resize and turn every fan and strip",
-    "Each port of each controller on its own; bring in your SignalRGB layout in one click",
-    "Nollie / PrismRGB controllers built in; motherboard headers, RAM and graphics cards through OpenRGB"
+    "Lighting: RGB RAM, graphics cards, keyboards and motherboard headers through OpenRGB - tested on real hardware",
+    "Lighting tells you when OpenRGB is needed and installs it with one button",
+    "A keyboard OpenRGB drives is not driven twice through Windows Dynamic Lighting"
   ],
   "published": "2026-12-09"
 }
