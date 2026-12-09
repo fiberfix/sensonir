@@ -1,10 +1,10 @@
 {
-  "version": "0.9.16",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.16/Sensonir-Setup-0.9.16.exe",
-  "sha256": "66c21e206216f7ad0f4e957fc89df3922327fa2cc2af2d2e07bd07def587c624",
-  "size": 41306450,
+  "version": "0.9.17",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.17/Sensonir-Setup-0.9.17.exe",
+  "sha256": "e39d50f9f2ba7bf5fc706affcd2d271ea3829ff29a163674fe5f55ffb29eeb8b",
+  "size": 41308120,
   "notes": [
-    "Updates from inside Sensonir install reliably again (Setup now waits for Sensonir to close)"
+    "Lighting: a device that was asleep when Sensonir started (such as a wireless keyboard) joins by itself once it wakes"
   ],
   "published": "2026-12-09"
 }
