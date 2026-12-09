@@ -1,10 +1,11 @@
 {
-  "version": "0.9.17",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.17/Sensonir-Setup-0.9.17.exe",
-  "sha256": "e39d50f9f2ba7bf5fc706affcd2d271ea3829ff29a163674fe5f55ffb29eeb8b",
-  "size": 41308120,
+  "version": "0.9.18",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.18/Sensonir-Setup-0.9.18.exe",
+  "sha256": "26bb2f9f99430207f775fc71e9f4263317d4afa18d40afca4dbe4ad76d88c49f",
+  "size": 41307695,
   "notes": [
-    "Lighting: a device that was asleep when Sensonir started (such as a wireless keyboard) joins by itself once it wakes"
+    "Cooling: the fan check now really runs - turning fan control on works",
+    "If Sensonir was stopped without giving the fans back, they return to the BIOS when it starts again"
   ],
   "published": "2026-12-09"
 }
