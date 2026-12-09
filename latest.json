@@ -1,13 +1,14 @@
 {
-  "version": "0.9.22",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.22/Sensonir-Setup-0.9.22.exe",
-  "sha256": "ee25fd3b7eaa95118bff8c5237bd5754e9563cb76ff0c57a001a7a9ca9417330",
-  "size": 41331059,
+  "version": "0.9.23",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.23/Sensonir-Setup-0.9.23.exe",
+  "sha256": "239172f10f2d554e534e9d28a8a4aec574722a3cb6625ecdd4d8537eb04ec228",
+  "size": 41434937,
   "notes": [
-    "Panel: numbers run to each new reading like a sports-car dash, with a short glow in the tile's color",
-    "Panel: bars sweep like a needle with a glowing tip; times and names roll over",
-    "Panel: nothing jumps any more - the boxes keep their size when values change",
-    "Settings: sliders go straight to where you click and stay steady while you drag"
+    "New Maintenance page: clean junk files, the Recycle Bin, Windows Update leftovers and browser caches (cookies only if you tick them)",
+    "Registry: removes only entries left by removed programs - backed up first, one click puts them back",
+    "Startup programs, heavy programs in the background and services - see what slows the computer and turn it off",
+    "Microsoft Defender: quick, full, folder and offline scans, fresh definitions and found threats",
+    "Windows Update: install, pause, history and repair"
   ],
   "published": "2026-12-09"
 }
