@@ -1,13 +1,13 @@
 {
-  "version": "0.9.8",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.8/Sensonir-Setup-0.9.8.exe",
-  "sha256": "81b4a2c3db37d45fa5aa50f224cbc7e2d49cf9624ea591e3c9e990a68934cc48",
-  "size": 32937120,
+  "version": "0.9.9",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.9/Sensonir-Setup-0.9.9.exe",
+  "sha256": "65900a7c755bffd600c290ec785c0707cba8148d0ba5de608afe35f319ed55bc",
+  "size": 33489226,
   "notes": [
-    "Performance window: a small floating window with every reading by category",
-    "Drag it anywhere, keep it above the stress test, make it see-through",
-    "Start and stop a test from it; highest values per test",
-    "Ctrl+Alt+P shows or hides it from anywhere (also during a game or a test)"
+    "New: Drives - health of every SSD and hard drive in plain words",
+    "Partitions: create, delete, format, resize, letters and names on a visual map",
+    "Self-test, surface scan and S.M.A.R.T. details with explanations",
+    "File-system repair, TRIM and defrag, a speed test and secure erase"
   ],
   "published": "2026-12-09"
 }
