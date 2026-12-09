@@ -1,11 +1,11 @@
 {
-  "version": "0.9.18",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.18/Sensonir-Setup-0.9.18.exe",
-  "sha256": "26bb2f9f99430207f775fc71e9f4263317d4afa18d40afca4dbe4ad76d88c49f",
-  "size": 41307695,
+  "version": "0.9.19",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.19/Sensonir-Setup-0.9.19.exe",
+  "sha256": "88e803051c03d1aec630bf3ae7a7e859e2eab3a8a27cbb167d2a0f5ff45577b3",
+  "size": 41319259,
   "notes": [
-    "Cooling: the fan check now really runs - turning fan control on works",
-    "If Sensonir was stopped without giving the fans back, they return to the BIOS when it starts again"
+    "Updates: the \"new version\" window opens as soon as Sensonir is back on screen, also when it was minimized",
+    "Sensonir looks for a new version every 30 minutes; \"Not now\" waits until the next start"
   ],
   "published": "2026-12-09"
 }
