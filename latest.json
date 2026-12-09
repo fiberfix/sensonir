@@ -1,15 +1,13 @@
 {
-  "version": "0.9.7",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.7/Sensonir-Setup-0.9.7.exe",
-  "sha256": "84f7f52974ca247c21f69348fb55f8bf7a3b0cf2c66f1d46b750b1fb512c3f72",
-  "size": 32919722,
+  "version": "0.9.8",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.8/Sensonir-Setup-0.9.8.exe",
+  "sha256": "81b4a2c3db37d45fa5aa50f224cbc7e2d49cf9624ea591e3c9e990a68934cc48",
+  "size": 32937120,
   "notes": [
-    "Much smoother: the sensor engine runs on its own, so the window never waits for the hardware",
-    "Graphs and bars glide at your screen's refresh rate (up to 144 Hz)",
-    "Live monitor: every sensor live, for stress and temperature tests",
-    "Test sessions with lowest / highest / average and a saved report",
-    "A graph of any sensors, and the monitor in its own window",
-    "Taskbar sensors: any reading as a live icon next to the clock"
+    "Performance window: a small floating window with every reading by category",
+    "Drag it anywhere, keep it above the stress test, make it see-through",
+    "Start and stop a test from it; highest values per test",
+    "Ctrl+Alt+P shows or hides it from anywhere (also during a game or a test)"
   ],
   "published": "2026-12-09"
 }
