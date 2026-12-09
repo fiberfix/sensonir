@@ -1,11 +1,10 @@
 {
-  "version": "0.9.15",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.15/Sensonir-Setup-0.9.15.exe",
-  "sha256": "77c4c526370d8610b8cad254ddefb3f64d7dbf6ada29527b5fa118068b050b7f",
-  "size": 41313987,
+  "version": "0.9.16",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.16/Sensonir-Setup-0.9.16.exe",
+  "sha256": "66c21e206216f7ad0f4e957fc89df3922327fa2cc2af2d2e07bd07def587c624",
+  "size": 41306450,
   "notes": [
-    "Cooling: choosing a profile turns fan control on (before, it waited for the switch)",
-    "Lighting: a wireless keyboard that is asleep no longer hides the RAM and graphics card lighting"
+    "Updates from inside Sensonir install reliably again (Setup now waits for Sensonir to close)"
   ],
   "published": "2026-12-09"
 }
