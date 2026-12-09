@@ -1,14 +1,10 @@
 {
-  "version": "0.9.23",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.23/Sensonir-Setup-0.9.23.exe",
-  "sha256": "239172f10f2d554e534e9d28a8a4aec574722a3cb6625ecdd4d8537eb04ec228",
-  "size": 41434937,
+  "version": "0.9.24",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.24/Sensonir-Setup-0.9.24.exe",
+  "sha256": "9ae88a75856db5dcd06a0974c3d065e26d30fb57f287f9638c67bbac3bc45f62",
+  "size": 41433540,
   "notes": [
-    "New Maintenance page: clean junk files, the Recycle Bin, Windows Update leftovers and browser caches (cookies only if you tick them)",
-    "Registry: removes only entries left by removed programs - backed up first, one click puts them back",
-    "Startup programs, heavy programs in the background and services - see what slows the computer and turn it off",
-    "Microsoft Defender: quick, full, folder and offline scans, fresh definitions and found threats",
-    "Windows Update: install, pause, history and repair"
+    "Maintenance: when Sensonir is not running as administrator, every screen says so and offers \"Restart as administrator\""
   ],
   "published": "2026-12-09"
 }
