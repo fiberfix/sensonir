@@ -1,11 +1,12 @@
 {
-  "version": "0.9.19",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.19/Sensonir-Setup-0.9.19.exe",
-  "sha256": "88e803051c03d1aec630bf3ae7a7e859e2eab3a8a27cbb167d2a0f5ff45577b3",
-  "size": 41319259,
+  "version": "0.9.20",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.20/Sensonir-Setup-0.9.20.exe",
+  "sha256": "87c7205a06a278da720f5a12149b86c04e82f45167c68e3982496722da9bd78b",
+  "size": 41317986,
   "notes": [
-    "Updates: the \"new version\" window opens as soon as Sensonir is back on screen, also when it was minimized",
-    "Sensonir looks for a new version every 30 minutes; \"Not now\" waits until the next start"
+    "Smoother: graphs glide in step with your screen - 240 Hz on a 240 Hz monitor, 60 Hz on the panel",
+    "Graphs move by fractions of a pixel instead of jumping whole pixels",
+    "The panel no longer stalls for a moment each time new readings arrive"
   ],
   "published": "2026-12-09"
 }
