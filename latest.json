@@ -1,10 +1,13 @@
 {
-  "version": "0.9.24",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.24/Sensonir-Setup-0.9.24.exe",
-  "sha256": "9ae88a75856db5dcd06a0974c3d065e26d30fb57f287f9638c67bbac3bc45f62",
-  "size": 41433540,
+  "version": "0.9.25",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.25/Sensonir-Setup-0.9.25.exe",
+  "sha256": "7a904826679e71283c5ddd0d3f3d80358d074d05beabe590fb0e8c9674dcb4f4",
+  "size": 41502924,
   "notes": [
-    "Maintenance: when Sensonir is not running as administrator, every screen says so and offers \"Restart as administrator\""
+    "New Uninstall page: remove programs completely - Store apps too, several at once, quietly when the program allows it",
+    "After the program's own uninstaller, Sensonir finds what it left: folders, registry, services, tasks and shortcuts",
+    "Stubborn programs: Force remove, also for programs that are not in the list (choose their folder)",
+    "Nothing is lost by mistake: everything removed is kept in a backup that Undo puts back"
   ],
   "published": "2026-12-09"
 }
