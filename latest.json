@@ -1,13 +1,13 @@
 {
-  "version": "0.9.9",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.9/Sensonir-Setup-0.9.9.exe",
-  "sha256": "65900a7c755bffd600c290ec785c0707cba8148d0ba5de608afe35f319ed55bc",
-  "size": 33489226,
+  "version": "0.9.10",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.10/Sensonir-Setup-0.9.10.exe",
+  "sha256": "a7bd44e4466bdb2f72a09e1c0abd181e355bad711bf248cf6ab33e448cac31de",
+  "size": 33562794,
   "notes": [
-    "New: Drives - health of every SSD and hard drive in plain words",
-    "Partitions: create, delete, format, resize, letters and names on a visual map",
-    "Self-test, surface scan and S.M.A.R.T. details with explanations",
-    "File-system repair, TRIM and defrag, a speed test and secure erase"
+    "New: Drivers - finds broken and missing drivers and explains them in plain words",
+    "Driver updates from Windows Update for this exact hardware, installed after a restore point",
+    "The official driver pages and tools of your computer's makers, chosen by model",
+    "Back up and restore every driver; restart, disable or reinstall a device"
   ],
   "published": "2026-12-09"
 }
