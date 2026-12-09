@@ -1,13 +1,13 @@
 {
-  "version": "0.9.10",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.10/Sensonir-Setup-0.9.10.exe",
-  "sha256": "a7bd44e4466bdb2f72a09e1c0abd181e355bad711bf248cf6ab33e448cac31de",
-  "size": 33562794,
+  "version": "0.9.11",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.11/Sensonir-Setup-0.9.11.exe",
+  "sha256": "6c617e31d3a6ca752d59c0ea27f1406e9c1e00fef9f70057e4c7232668703c19",
+  "size": 33634373,
   "notes": [
-    "New: Drivers - finds broken and missing drivers and explains them in plain words",
-    "Driver updates from Windows Update for this exact hardware, installed after a restore point",
-    "The official driver pages and tools of your computer's makers, chosen by model",
-    "Back up and restore every driver; restart, disable or reinstall a device"
+    "New: Cooling - Sensonir controls every fan, the water pump and the graphics card fans",
+    "Ready profiles: Quiet, Balanced, Performance, Full speed - and your own",
+    "A curve per fan by the processor, the graphics card or the hotter of the two",
+    "Calibration, a heat emergency at full speed, and the BIOS takes over when Sensonir closes"
   ],
   "published": "2026-12-09"
 }
