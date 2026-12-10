@@ -1,13 +1,13 @@
 {
-  "version": "0.9.25",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.25/Sensonir-Setup-0.9.25.exe",
-  "sha256": "7a904826679e71283c5ddd0d3f3d80358d074d05beabe590fb0e8c9674dcb4f4",
-  "size": 41502924,
+  "version": "0.9.26",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.26/Sensonir-Setup-0.9.26.exe",
+  "sha256": "be1c1bcbbd2d5e714bd4baec4bb97354c60debfa5e292441e58720fc0f4673b9",
+  "size": 41877655,
   "notes": [
-    "New Uninstall page: remove programs completely - Store apps too, several at once, quietly when the program allows it",
-    "After the program's own uninstaller, Sensonir finds what it left: folders, registry, services, tasks and shortcuts",
-    "Stubborn programs: Force remove, also for programs that are not in the list (choose their folder)",
-    "Nothing is lost by mistake: everything removed is kept in a backup that Undo puts back"
+    "New Backup page: plans that back up your folders and/or a full Windows image, on a schedule, to any drive",
+    "Folders: an exact, up-to-date copy - only changes are copied; deleted and older files are kept 30 days",
+    "Windows image: a bootable ISO - write it to a USB drive with Rufus and restore the whole computer from Sensonir's restore screen",
+    "Runs even when Sensonir is closed; if the computer was off, the backup runs as soon as it is on; a missing drive is retried every hour"
   ],
-  "published": "2026-12-09"
+  "published": "2026-12-10"
 }
