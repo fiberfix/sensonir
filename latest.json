@@ -1,13 +1,12 @@
 {
-  "version": "0.9.26",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.26/Sensonir-Setup-0.9.26.exe",
-  "sha256": "be1c1bcbbd2d5e714bd4baec4bb97354c60debfa5e292441e58720fc0f4673b9",
-  "size": 41877655,
+  "version": "0.9.27",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.27/Sensonir-Setup-0.9.27.exe",
+  "sha256": "2a7b7eaa6f41d3fe8fd8c9be1dc6a2c19606da4f032454d66953abea6308085b",
+  "size": 41882243,
   "notes": [
-    "New Backup page: plans that back up your folders and/or a full Windows image, on a schedule, to any drive",
-    "Folders: an exact, up-to-date copy - only changes are copied; deleted and older files are kept 30 days",
-    "Windows image: a bootable ISO - write it to a USB drive with Rufus and restore the whole computer from Sensonir's restore screen",
-    "Runs even when Sensonir is closed; if the computer was off, the backup runs as soon as it is on; a missing drive is retried every hour"
+    "Windows image restore fixed: the restore screen now restores Windows and makes the disk start it",
+    "The restore USB starts on computers with Secure Boot turned on",
+    "Works on both new (UEFI / GPT) and older (BIOS / MBR) computers"
   ],
   "published": "2026-12-10"
 }
