@@ -1,12 +1,11 @@
 {
-  "version": "0.9.27",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.27/Sensonir-Setup-0.9.27.exe",
-  "sha256": "2a7b7eaa6f41d3fe8fd8c9be1dc6a2c19606da4f032454d66953abea6308085b",
-  "size": 41882243,
+  "version": "0.9.28",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.28/Sensonir-Setup-0.9.28.exe",
+  "sha256": "957a908e07e4a23a8a72eee6b9e6433811b1d9478c0163ae7ddc01d078a6723d",
+  "size": 42723526,
   "notes": [
-    "Windows image restore fixed: the restore screen now restores Windows and makes the disk start it",
-    "The restore USB starts on computers with Secure Boot turned on",
-    "Works on both new (UEFI / GPT) and older (BIOS / MBR) computers"
+    "New features and improvements",
+    "Bug fixes"
   ],
-  "published": "2026-12-10"
+  "published": "2026-12-11"
 }
