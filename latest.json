@@ -1,11 +1,10 @@
 {
-  "version": "0.9.48",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.48/Sensonir-Setup-0.9.48.exe",
-  "sha256": "4a2021a3c55b36f6af4c04ac1b733ae824cdeb4d104597f70f3eec02770de6c0",
-  "size": 47541248,
+  "version": "0.9.49",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.49/Sensonir-Setup-0.9.49.exe",
+  "sha256": "e78ee8fc46a76e04103b707abb20c231f82a61236ffefaeec0f29abef1047ff5",
+  "size": 47592960,
   "notes": [
-    "Back up and restore all your settings",
-    "Keep your settings when removing Sensonir"
+    "New look: premium colors and new icons"
   ],
   "published": "2026-12-12"
 }
