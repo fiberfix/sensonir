@@ -1,11 +1,10 @@
 {
-  "version": "0.10.4",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.4/Sensonir-Setup-0.10.4.exe",
-  "sha256": "bdc24271fb299ce7738def997726158f71e0543fd15adc1d3157aec1cc4fe582",
-  "size": 48022528,
+  "version": "0.10.5",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.5/Sensonir-Setup-0.10.5.exe",
+  "sha256": "987a61aec9c12df4c80737fb14df3665ac76c21c1438a048c8d9c44e2d0929ac",
+  "size": 48033280,
   "notes": [
-    "Game overlay: smoother, place it anywhere, three new designs",
-    "Bug fixes"
+    "Pump screen: five new premium designs and colors that follow the lighting"
   ],
   "published": "2026-12-13"
 }
