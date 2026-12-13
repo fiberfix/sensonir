@@ -1,10 +1,10 @@
 {
-  "version": "0.10.1",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.1/Sensonir-Setup-0.10.1.exe",
-  "sha256": "a168cc80dc6f2b9b55675a459a145284b88bfd499d2872ef409d0e06902072c2",
-  "size": 47958016,
+  "version": "0.10.2",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.2/Sensonir-Setup-0.10.2.exe",
+  "sha256": "82131bd0ec3a17ee764e6e3854fc3b6a5f6119e5ab04041644dbb7ad8bd67b5d",
+  "size": 47964160,
   "notes": [
-    "Choose the language while installing"
+    "Lighting layout: clearer items, turning and placing, the effect on the canvas"
   ],
   "published": "2026-12-13"
 }
