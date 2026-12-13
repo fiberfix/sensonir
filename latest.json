@@ -1,11 +1,11 @@
 {
-  "version": "0.10.3",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.3/Sensonir-Setup-0.10.3.exe",
-  "sha256": "ffa221a3c9bbb3d7ccd26f2f77c46bac893f153281da34a18b45b4b5b04935be",
-  "size": 47995904,
+  "version": "0.10.4",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.4/Sensonir-Setup-0.10.4.exe",
+  "sha256": "bdc24271fb299ce7738def997726158f71e0543fd15adc1d3157aec1cc4fe582",
+  "size": 48022528,
   "notes": [
-    "Laptop cooling modes",
-    "New lighting layout"
+    "Game overlay: smoother, place it anywhere, three new designs",
+    "Bug fixes"
   ],
   "published": "2026-12-13"
 }
