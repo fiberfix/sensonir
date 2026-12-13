@@ -1,11 +1,11 @@
 {
-  "version": "0.9.50",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.9.50/Sensonir-Setup-0.9.50.exe",
-  "sha256": "d1e3abe3025190ad1becaa3f30d1da5dfb2068ca6834c92b685049a861963add",
-  "size": 47599104,
+  "version": "0.10.0",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.0/Sensonir-Setup-0.10.0.exe",
+  "sha256": "599c4e63a6a8d40798acbc120669ae1f2c8f784573b0a10a1cffe1faca4052a4",
+  "size": 47946752,
   "notes": [
-    "Choose what the close button does: keep running or close",
-    "Backups to network drives"
+    "Sensonir in Hebrew (Settings > Appearance > Language)",
+    "New features and improvements"
   ],
-  "published": "2026-12-12"
+  "published": "2026-12-13"
 }
