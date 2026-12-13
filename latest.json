@@ -1,10 +1,11 @@
 {
-  "version": "0.10.2",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.2/Sensonir-Setup-0.10.2.exe",
-  "sha256": "82131bd0ec3a17ee764e6e3854fc3b6a5f6119e5ab04041644dbb7ad8bd67b5d",
-  "size": 47964160,
+  "version": "0.10.3",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.3/Sensonir-Setup-0.10.3.exe",
+  "sha256": "ffa221a3c9bbb3d7ccd26f2f77c46bac893f153281da34a18b45b4b5b04935be",
+  "size": 47995904,
   "notes": [
-    "Lighting layout: clearer items, turning and placing, the effect on the canvas"
+    "Laptop cooling modes",
+    "New lighting layout"
   ],
   "published": "2026-12-13"
 }
