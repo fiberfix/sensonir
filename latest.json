@@ -1,10 +1,11 @@
 {
-  "version": "0.10.5",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.5/Sensonir-Setup-0.10.5.exe",
-  "sha256": "987a61aec9c12df4c80737fb14df3665ac76c21c1438a048c8d9c44e2d0929ac",
-  "size": 48033280,
+  "version": "0.10.7",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.7/Sensonir-Setup-0.10.7.exe",
+  "sha256": "f32d23c2bedeea1169ca3d7c7bb1a93265f8a3915ee11ae0f40bca9e4676842f",
+  "size": 48054784,
   "notes": [
-    "Pump screen: five new premium designs and colors that follow the lighting"
+    "Eleven new premium lighting effects",
+    "Pump screen: moving backgrounds (the lighting itself, live), three new designs, a design carousel"
   ],
-  "published": "2026-12-13"
+  "published": "2026-12-14"
 }
