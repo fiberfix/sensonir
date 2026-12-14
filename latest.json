@@ -1,11 +1,11 @@
 {
-  "version": "0.10.7",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.7/Sensonir-Setup-0.10.7.exe",
-  "sha256": "f32d23c2bedeea1169ca3d7c7bb1a93265f8a3915ee11ae0f40bca9e4676842f",
-  "size": 48054784,
+  "version": "0.10.8",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.8/Sensonir-Setup-0.10.8.exe",
+  "sha256": "e1eb206a598ea04727dc6824b3f2dc4d41011664f19d5e609e3ea4bd0a56511e",
+  "size": 48056832,
   "notes": [
-    "Eleven new premium lighting effects",
-    "Pump screen: moving backgrounds (the lighting itself, live), three new designs, a design carousel"
+    "Drivers: Intel Wi-Fi, Bluetooth and graphics updates straight from Intel",
+    "Fixed device names with special characters"
   ],
   "published": "2026-12-14"
 }
