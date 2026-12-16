@@ -1,10 +1,11 @@
 {
-  "version": "0.10.10",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.10/Sensonir-Setup-0.10.10.exe",
-  "sha256": "175c9df1539cf25198bc7d8f3c281041d7745cbe860772a2891355e2009645fd",
-  "size": 48076288,
+  "version": "0.10.11",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.11/Sensonir-Setup-0.10.11.exe",
+  "sha256": "01563aacd37f9fe10a2ca020fdfeac148eb41215e7d1bb0ff2554da4b0be4452",
+  "size": 47979008,
   "notes": [
-    "Window buttons in the window's top corner, as in Windows"
+    "A new Sensonir icon",
+    "New progress bars and setup window in the logo's colors"
   ],
   "published": "2026-12-16"
 }
