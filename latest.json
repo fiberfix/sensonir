@@ -1,13 +1,10 @@
 {
-  "version": "0.10.9",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.9/Sensonir-Setup-0.10.9.exe",
-  "sha256": "35b122930a253d3dc6a8cf7dcfac7220967a0107942ef16d2b55a9173af61335",
-  "size": 48075776,
+  "version": "0.10.10",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.10/Sensonir-Setup-0.10.10.exe",
+  "sha256": "175c9df1539cf25198bc7d8f3c281041d7745cbe860772a2891355e2009645fd",
+  "size": 48076288,
   "notes": [
-    "A smoother start: no small windows flashing on the screen",
-    "Updates: Sensonir closes by itself before the update installs",
-    "Drivers: several drivers install one after another, each when the previous one finished",
-    "Redesigned window buttons"
+    "Window buttons in the window's top corner, as in Windows"
   ],
   "published": "2026-12-16"
 }
