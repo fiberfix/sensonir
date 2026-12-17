@@ -1,10 +1,10 @@
 {
-  "version": "0.10.13",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.13/Sensonir-Setup-0.10.13.exe",
-  "sha256": "9d8059cccdd52c3ae90ebdc587f2809efd03312bf8c9eae2aee5f5d89a1d598b",
-  "size": 48071168,
+  "version": "0.10.14",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.14/Sensonir-Setup-0.10.14.exe",
+  "sha256": "e4232bdedb23066dbdc1ee4108cc8573f5a745e32250cca1a7d2b563c9098564",
+  "size": 48062976,
   "notes": [
-    "New features and improvements"
+    "Improvements"
   ],
   "published": "2026-12-17"
 }
