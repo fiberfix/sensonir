@@ -1,12 +1,10 @@
 {
-  "version": "0.10.12",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.12/Sensonir-Setup-0.10.12.exe",
-  "sha256": "ca34a262d142b9880e02604ffd88b25ecfa39d515fcc333ff9073ef838569515",
-  "size": 47998976,
+  "version": "0.10.13",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.13/Sensonir-Setup-0.10.13.exe",
+  "sha256": "9d8059cccdd52c3ae90ebdc587f2809efd03312bf8c9eae2aee5f5d89a1d598b",
+  "size": 48071168,
   "notes": [
-    "Lighting: give any device its own effect and color, apart from the rest",
-    "Lighting layout: more kinds of items recognized, choose what an item is, easier resizing",
-    "Pump screen: plays the lighting effect itself, in step with the lights"
+    "New features and improvements"
   ],
-  "published": "2026-12-16"
+  "published": "2026-12-17"
 }
