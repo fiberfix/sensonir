@@ -1,10 +1,14 @@
 {
-  "version": "0.10.18",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.10.18/Sensonir-Setup-0.10.18.exe",
-  "sha256": "5a86b0460bd9c32eb64c027e355d5d3e4f8441dee306e07d71ca972ed77cf327",
-  "size": 48264704,
+  "version": "0.11.0",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.11.0/Sensonir-Setup-0.11.0.exe",
+  "sha256": "19a21d6018699dfd7186b3b8b6eda8d970d3b98a07b43b71049e6c576a7dff7e",
+  "size": 48500736,
   "notes": [
-    "New features and improvements"
+    "New Windows page: Windows' own settings in one place - screens, sound, network, look, taskbar, files, mouse, games, notifications, privacy, updates, accounts, time and language, and the computer itself",
+    "Quiet Windows: one click turns off the ads, the tips and the extra reports, after showing you the list",
+    "Search all the settings, and put any change back - also later",
+    "Save your settings to a file and set another computer the same way",
+    "Shows only what your computer and your version of Windows have"
   ],
   "published": "2026-12-22"
 }
