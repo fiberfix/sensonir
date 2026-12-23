@@ -1,11 +1,14 @@
 {
-  "version": "0.12.0",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.12.0/Sensonir-Setup-0.12.0.exe",
-  "sha256": "8d503935519501bc1fe0d64a9e1cae61b4614d0e673e8eac1635b847aa2f7b34",
-  "size": 48536576,
+  "version": "0.13.0",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.13.0/Sensonir-Setup-0.13.0.exe",
+  "sha256": "bff651eb4cdd1833232231da2f71665ab89e56d5f35f61e4763e884d08d153b9",
+  "size": 48585216,
   "notes": [
-    "Each screen on its own: one goes dark after 5 minutes, another after 10, and another stays on for ever (Power > Screen and sleep)",
-    "The computer's maker: battery charge limit, cooling, keyboard light and more on laptops that let programs change them, and a restart straight into the BIOS"
+    "Power is now inside Windows: everything about screens, sleep and power plans in one menu",
+    "New: Battery, for laptops - charge, wear, how long it lasts, charge limit and energy saver",
+    "When Windows and the laptop's maker have a setting for the same thing, you choose who decides",
+    "ASUS laptops: the charge limit you chose is set again after a restart, and ASUS OLED Care can be chosen here",
+    "Fix: a screen saver that a maker keeps in its own folder is changed and put back correctly"
   ],
   "published": "2026-12-23"
 }
