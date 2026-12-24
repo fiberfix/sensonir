@@ -3,13 +3,6 @@
   "url": "https://github.com/fiberfix/sensonir/releases/download/v0.14.0/Sensonir-Setup-0.14.0.exe",
   "sha256": "bb73b6ac91adcbd0d113f5930befe48ce860a5f6bfb9504baf0a2c6869d57786",
   "size": 48723456,
-  "notes": [
-    "Six new panel designs: a race car display, blades of light, a fighter cockpit, a skeleton watch, a retro night drive and a classic car",
-    "In every panel design the game's frame rate is now part of the design, in its own style and place",
-    "Lighting: a bigger canvas, also over the whole screen; hide an item from the canvas only; strips are stretched and turned by their ends",
-    "The pump's screen is an item on the lighting canvas, and shows the part of the effect it lies on",
-    "Fix: the light of a wireless keyboard or mouse comes back at the first touch after it went dark",
-    "Keyboards and mice: always lit, or dark after the time you choose"
-  ],
+  "notes": [],
   "published": "2026-12-24"
 }
