@@ -1,14 +1,15 @@
 {
-  "version": "0.13.0",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.13.0/Sensonir-Setup-0.13.0.exe",
-  "sha256": "bff651eb4cdd1833232231da2f71665ab89e56d5f35f61e4763e884d08d153b9",
-  "size": 48585216,
+  "version": "0.14.0",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.14.0/Sensonir-Setup-0.14.0.exe",
+  "sha256": "bb73b6ac91adcbd0d113f5930befe48ce860a5f6bfb9504baf0a2c6869d57786",
+  "size": 48723456,
   "notes": [
-    "Power is now inside Windows: everything about screens, sleep and power plans in one menu",
-    "New: Battery, for laptops - charge, wear, how long it lasts, charge limit and energy saver",
-    "When Windows and the laptop's maker have a setting for the same thing, you choose who decides",
-    "ASUS laptops: the charge limit you chose is set again after a restart, and ASUS OLED Care can be chosen here",
-    "Fix: a screen saver that a maker keeps in its own folder is changed and put back correctly"
+    "Six new panel designs: a race car display, blades of light, a fighter cockpit, a skeleton watch, a retro night drive and a classic car",
+    "In every panel design the game's frame rate is now part of the design, in its own style and place",
+    "Lighting: a bigger canvas, also over the whole screen; hide an item from the canvas only; strips are stretched and turned by their ends",
+    "The pump's screen is an item on the lighting canvas, and shows the part of the effect it lies on",
+    "Fix: the light of a wireless keyboard or mouse comes back at the first touch after it went dark",
+    "Keyboards and mice: always lit, or dark after the time you choose"
   ],
-  "published": "2026-12-23"
+  "published": "2026-12-24"
 }
