@@ -1,9 +1,9 @@
 {
-  "version": "0.17.3",
-  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.17.3/Sensonir-Setup-0.17.3.exe",
-  "sha256": "a88bd446e89b705bb576fc8e8ce33195f57a343878a0db6fd5debd402163724b",
-  "size": 62373376,
+  "version": "0.18.0",
+  "url": "https://github.com/fiberfix/sensonir/releases/download/v0.18.0/Sensonir-Setup-0.18.0.exe",
+  "sha256": "b31411d3fef35e07ca8ab4176b503383b1e0943e921d749a66680d8e9d49784e",
+  "size": 62540800,
   "notes": [],
   "published": "2026-12-30",
-  "signature": "VYaUooOX6Sy/ZKlVO4eiDswGdcXOucCn6acUmh+9NsCwK4z/MxRXBon2+GhGgTmDYS7KJz3ghGlk1kAbwp6zBw=="
+  "signature": "qa6T+hoNvtMV/QvtOJf4Uyc8LZOFGZoPjz7QGqWuWxGJD+WQxMH6PyhU8PC/rwWjwy+vwduiavWlPzwg+JN1DA=="
 }
